@@ -1,0 +1,204 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Quicksand',sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+h2, h3 {
+  color: rgb(175, 125, 15) !important;
+  font-variant: small-caps ;
+}
+
+footer {
+  padding: 20px;
+  color: white;
+  background-color: rgb(26, 49, 131);
+  text-align: center;
+  font-weight: bold;
+}
+
+nav a {
+  font-size: 18px;
+  font-weight: 400;
+  text-decoration: none;
+  color: white;
+}
+
+nav a:hover {
+  font-weight: bold;
+}
+
+.profile header{
+  text-align: center;
+}
+
+.featured-image{
+  width: 100%;
+  max-height: 300px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.profile img {
+  max-width: 200px;
+}
+
+.card {
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+  border-radius: 5px;
+  padding: 20px;
+}
+
+.jumbotronton{
+  font-size: 20px;
+  padding: 60px;
+  background-color: rgb(26, 49, 131);
+  text-align: center;
+  color: white;
+}
+
+nav ul{
+  padding-inline: 4rem;
+  display: flex;
+  gap: 2rem;
+}
+
+nav li{
+  list-style-type: none;
+}
+
+nav{
+  background-color: rgb(175, 125, 15);
+  padding: 5px;
+
+  position: sticky;
+  top: 0;
+}
+
+main{
+  padding: 20px;
+
+  display: flex;
+  gap: 1.5rem;
+  flex-flow: column nowrap;
+}
+
+#content {
+  flex: 5;
+  display: flex;
+  flex-flow: column nowrap;
+  gap: 1rem 2rem;
+}
+
+aside {
+  flex: 1;
+  align-self: center;
+}
+
+header {
+  display: inline;
+}
+
+/* Perangkat dengan lebar layar 1200px dan di bawahnya */
+@media screen and (max-width: 1200px) {
+  main {
+    flex-flow: column nowrap;
+  }
+ 
+  main aside {
+    align-self: center;
+  }
+}
+
+/* Perangkat dengan lebar layar 768px dan di bawahnya */
+@media screen and (max-width: 768px) {
+  nav ul {
+    justify-content: center;
+  }
+  main aside {
+    align-self: stretch;
+  }
+}
+
+
+/*
+p::first-letter{
+  font-size: 32px;
+  font-weight: bold;
+  color: saddlebrown;
+}
+
+blockquote::before,
+blockquote::after {
+  content: '"';
+  font-size: 24px;
+  font-weight: italic;
+  font-weight: bold;
+}
+.italic{
+  font-style: italic;
+}
+.oblique {
+  font-style: oblique;
+}
+.left{
+  text-align: left;
+}
+.right{
+  text-align: right;
+}
+.center{
+  text-align: center;
+}
+.justify{
+  text-align: justify;
+}
+.transform-none {
+  text-transform: none;
+}
+
+.transform-capitalize {
+  text-transform: capitalize;
+}
+
+.transform-lowercase {
+  text-transform: lowercase;
+}
+
+.transform-uppercase {
+  text-transform: uppercase !important;
+}
+.letter-spacing{
+  letter-spacing: 4px;
+}
+.word-spacing{
+  word-spacing: 1.5em;
+}
+.one {
+  text-shadow: 2px 2px 0px #000000;
+  background-color: #eeeeee;
+  color: #666666;
+}
+
+.two {
+  text-shadow: 4px 4px 3px #666666;
+  background-color: #dddddd;
+  color: #666666;
+}
+
+.three {
+  text-shadow: 4px 4px 7px #111111;
+  background-color: #eb8b8b;
+  color: #ffffff;
+}
+
+.four {
+  text-shadow: -2px -2px #666666;
+  background-color: #ddff6dd7;
+  color: #bbbbbb;
+}
+*/
